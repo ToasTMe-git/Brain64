@@ -1,2 +1,3 @@
 # Brain64
-input -> 64
+----
+rust Barin
